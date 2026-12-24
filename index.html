@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name, DevOps Student</title>
+<meta name="description" content="Portfolio of a DevOps student: AWS, Docker, Linux and CI/CD projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Your Name</a>
+    <nav aria-label="Sections">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <h1>I ship code from a git push to a running container.</h1>
+      <p class="lede">I'm a DevOps student learning to build, containerize and deploy applications on AWS. This page is a test deployment hosted on GitHub Pages.</p>
+      <ol class="pipeline" aria-label="My deployment workflow">
+        <li><b>Commit</b><span class="ok">Git and GitHub</span></li>
+        <li><b>Build</b><span class="ok">Docker image</span></li>
+        <li><b>Push</b><span class="ok">Amazon ECR</span></li>
+        <li><b>Run</b><span class="ok">Amazon ECS</span></li>
+      </ol>
+    </div>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <article class="project">
+        <h3>Streamlit app on ECS</h3>
+        <span class="status">Deployed</span>
+        <p>A Streamlit data app packaged with a Dockerfile, stored in ECR and run as a Fargate service on ECS.</p>
+        <p class="tools">Docker, ECR, ECS Fargate, Git</p>
+      </article>
+
+      <article class="project">
+        <h3>Jobs portal on EC2</h3>
+        <span class="status">Deployed</span>
+        <p>A Laravel jobs portal deployed to an Ubuntu EC2 server and served with a web server.</p>
+        <p class="tools">Laravel, Ubuntu, EC2, Nginx</p>
+      </article>
+
+      <article class="project">
+        <h3>This portfolio</h3>
+        <span class="status wip">Testing</span>
+        <p>A single HTML file published through GitHub Pages to practice a simple Git-based release.</p>
+        <p class="tools">HTML, CSS, GitHub Pages</p>
+      </article>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Cloud</dt>
+        <dd>AWS EC2, ECR, ECS, IAM, security groups</dd>
+        <dt>Containers</dt>
+        <dd>Docker, Dockerfiles, image builds and registries</dd>
+        <dt>Linux</dt>
+        <dd>Ubuntu administration, SSH, systemd, Nginx</dd>
+        <dt>Version control</dt>
+        <dd>Git and GitHub workflows</dd>
+      </dl>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>I'm looking for an internship or junior DevOps role. Send me a message or look through my code.</p>
+      <div class="links">
+        <a class="btn main" href="mailto:you@example.com">Email me</a>
+        <a class="btn" href="https://github.com/your-username">GitHub profile</a>
+        <a class="btn" href="https://www.linkedin.com/in/your-username">LinkedIn profile</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">Built by hand with HTML, CSS and JavaScript. &copy; <span id="year">2026</span> Your Name</div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
